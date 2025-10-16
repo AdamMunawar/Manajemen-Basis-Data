@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  pgadmin:
+  
+    image: dpage/pgadmin4
+    container_name: pgadmin_MuhammadAdamSirojuddinMunawar
+    restart: always
+    environment:
+      
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD}
+    ports:
+      - "44133:80"
+    networks:
+      - uts-network
+
+networks:
+  uts-network:
+    external: true

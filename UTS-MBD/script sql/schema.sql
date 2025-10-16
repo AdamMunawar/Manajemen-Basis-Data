@@ -1,0 +1,8 @@
+CREATE SCHEMA SALAM;
+
+CREATE TABLE SALAM.mahasiswas (
+    nim VARCHAR(10) PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE, 
+    angkatan INT NOT NULL CHECK (angkatan > 2021) 
+);
